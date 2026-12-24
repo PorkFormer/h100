@@ -1,0 +1,24 @@
+label start 0 easy 264 100 q2 q8 wrong-by-4k recover-after-4k mean-length [9.5690e+01 9.8580e+01 1.2300e+00 2.8000e-01 9.1432e+02]
+label start 0 easy 264 200 q2 q8 wrong-by-4k recover-after-4k mean-length [ 96.4   97.59   2.41   0.   844.58]
+8K pp delta & paired question interval -0.99 [-1.89 -0.14]
+label start 0 recoverable 101 100 q2 q8 wrong-by-4k recover-after-4k mean-length [  20.92   60.27   20.79   10.89 3389.88]
+label start 0 recoverable 101 200 q2 q8 wrong-by-4k recover-after-4k mean-length [3.04500e+01 4.77700e+01 5.02500e+01 3.70000e-01 2.19635e+03]
+absent now / not easy / mixed / mixed with mid wrong 39 31 16 13
+8K pp delta & paired question interval -12.5 [-16.83  -8.17]
+label start 0 other 235 100 q2 q8 wrong-by-4k recover-after-4k mean-length [3.56000e+00 4.57000e+00 7.48400e+01 2.70000e-01 2.56199e+03]
+label start 0 other 235 200 q2 q8 wrong-by-4k recover-after-4k mean-length [4.20000e+00 4.57000e+00 9.24500e+01 5.00000e-02 1.84538e+03]
+8K pp delta & paired question interval 0.0 [-0.96  1.01]
+label start 8 easy 263 100 q2 q8 wrong-by-4k recover-after-4k mean-length [9.582e+01 9.829e+01 1.570e+00 1.400e-01 9.009e+02]
+label start 8 easy 263 200 q2 q8 wrong-by-4k recover-after-4k mean-length [ 96.77  98.     1.95   0.   833.72]
+8K pp delta & paired question interval -0.29 [-1.09  0.52]
+label start 8 recoverable 110 100 q2 q8 wrong-by-4k recover-after-4k mean-length [  20.91   57.73   24.77   11.36 3342.42]
+label start 8 recoverable 110 200 q2 q8 wrong-by-4k recover-after-4k mean-length [3.06800e+01 4.72700e+01 5.03400e+01 1.10000e-01 2.16325e+03]
+absent now / not easy / mixed / mixed with mid wrong 49 38 22 14
+8K pp delta & paired question interval -10.45 [-14.43  -6.59]
+label start 8 other 227 100 q2 q8 wrong-by-4k recover-after-4k mean-length [2.64000e+00 3.19000e+00 7.58800e+01 1.70000e-01 2.55731e+03]
+label start 8 other 227 200 q2 q8 wrong-by-4k recover-after-4k mean-length [3.19000e+00 3.69000e+00 9.37200e+01 1.10000e-01 1.82071e+03]
+8K pp delta & paired question interval 0.5 [-0.55  1.6 ]
+(1, 'floor6') {'steps': 100, 'full': 118109716, 'actor': 108957984, 'groups': 3792, 'd': 8437, 'd_full': 8437, 'mid_wrong': 8000, 'mid_full': 6873, 'continued_wrong_mid_tokens': 5907456} actor % 92.251
+(1, 'current_only') {'steps': 100, 'full': 118109716, 'actor': 100961223, 'groups': 3792, 'd': 8437, 'd_full': 8437, 'mid_wrong': 8000, 'mid_full': 8000, 'continued_wrong_mid_tokens': 0} actor % 85.481
+(2, 'floor6') {'steps': 100, 'full': 68913199, 'actor': 67353088, 'groups': 887, 'd': 1466, 'd_full': 1466, 'mid_wrong': 1217, 'mid_full': 1120, 'continued_wrong_mid_tokens': 174080} actor % 97.736
+(2, 'current_only') {'steps': 100, 'full': 68913199, 'actor': 67098442, 'groups': 887, 'd': 1466, 'd_full': 1466, 'mid_wrong': 1217, 'mid_full': 1217, 'continued_wrong_mid_tokens': 0} actor % 97.367
