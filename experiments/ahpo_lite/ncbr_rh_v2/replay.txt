@@ -1,0 +1,6 @@
+Floor6 proxy split 0 extra, formerly recoverable, formerly easy, other 21 13 3 5
+Floor6 proxy split 8 extra, formerly recoverable, formerly easy, other 17 14 0 3
+Lite steps 101 200 {'steps': 100, 'full': 118109716, 'old': 100961223, 'new': 102653081, 'added': 2377, 'groups': 992, 'lost': 0, 'wrong_old': 8000, 'wrong_new': 10377, 'pos': 8643, 'pos_old': 8437, 'pos_new': 8437}
+actor % 85.481 86.913
+Lite steps 201 300 {'steps': 100, 'full': 68913199, 'old': 67098442, 'new': 67596598, 'added': 1376, 'groups': 904, 'lost': 0, 'wrong_old': 1217, 'wrong_new': 2593, 'pos': 1534, 'pos_old': 1466, 'pos_new': 1466}
+actor % 97.367 98.089
